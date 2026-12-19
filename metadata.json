@@ -1,0 +1,8 @@
+{
+  "name": "Diabetes Plate Method Poster Maker",
+  "description": "Customize and export a 100% vector Diabetes Plate Method nutrition poster with portion guides and editable food lists in US Letter and A4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
