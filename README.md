@@ -1,3 +1,4 @@
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
 # Diabetes Plate Method Poster Maker
 
 Create a crisp, kitchen-ready **Diabetes Plate Method** nutrition wall chart right in your browser—no design software required. **Diabetes Plate Method Poster Maker** combines a central illustrated 50/25/25 plate diagram, hand-portion visual guides, four one-click diet presets, and eight fully editable food categories so you can personalize your daily meal reference and export a 100% vector PDF in US Letter or A4.
